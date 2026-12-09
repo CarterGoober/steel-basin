@@ -48,7 +48,3 @@ In Settings > Pages, choose **Deploy from a branch**, then **main** and **/ (roo
 
 - The structural solver is a simplified hybrid, not a full independent-node simulation comparable to BeamNG.drive.
 - Build 12 was tested in headless Chromium with the Canvas fallback. WebGL and performance on physical Chromebooks were not verified in this build.
-
-## License
-
-No license is included. The repository owner should choose and add a license before inviting redistribution or contributions.
